@@ -32,6 +32,50 @@ Proyek ini dibuat sebagai proyek praktikum mata kuliah **Keamanan Web** pada Pro
 - **Pengiriman akun game** — penjual mengirim informasi akun kepada pembeli melalui sistem.
 - **Konfirmasi penyelesaian** — pembeli dapat mengonfirmasi bahwa akun telah diterima.
 
+## Screenshot Aplikasi
+
+Berikut adalah dokumentasi tampilan asli aplikasi GameBid.
+
+<p align="center">
+  <img src="docs/screenshots/01-home.jpg" alt="Halaman beranda GameBid" width="48%">
+  <img src="docs/screenshots/02-admin-dashboard.jpg" alt="Dashboard admin GameBid" width="48%">
+</p>
+<p align="center">
+  <sub>Halaman Beranda</sub> &nbsp; | &nbsp; <sub>Dashboard Admin</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/03-manage-categories.jpg" alt="Halaman pengelolaan kategori" width="48%">
+  <img src="docs/screenshots/03-seller-dashboard.jpg" alt="Dashboard penjual GameBid" width="48%">
+</p>
+<p align="center">
+  <sub>Kelola Kategori</sub> &nbsp; | &nbsp; <sub>Dashboard Penjual</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/04-auction-detail.jpg" alt="Halaman detail lelang" width="48%">
+  <img src="docs/screenshots/05-add-game-item.jpg" alt="Form tambah item game" width="48%">
+</p>
+<p align="center">
+  <sub>Detail Lelang</sub> &nbsp; | &nbsp; <sub>Tambah Item Game</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/06-create-auction.jpg" alt="Form buat lelang" width="48%">
+  <img src="docs/screenshots/05-payment-verification.jpg" alt="Halaman verifikasi pembayaran" width="48%">
+</p>
+<p align="center">
+  <sub>Buat Lelang</sub> &nbsp; | &nbsp; <sub>Verifikasi Pembayaran</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/07-transaction-detail.jpg" alt="Halaman detail transaksi" width="48%">
+  <img src="docs/screenshots/06-account-delivery.jpg" alt="Halaman pengiriman akun game" width="48%">
+</p>
+<p align="center">
+  <sub>Detail Transaksi</sub> &nbsp; | &nbsp; <sub>Pengiriman Akun Game</sub>
+</p>
+
 ## Hak Akses Pengguna
 
 | Role | Hak akses utama |
